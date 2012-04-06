@@ -1,0 +1,9 @@
+`ExtLib`_
+ ExtLib has ``mUTF8`` module. But it does not have UTF-16/32 support.
+
+`Camomile`_
+ Camomile is better and full-scale for handling unicode.
+ However, it's too large for my purpose.
+
+.. _`ExtLib`: http://code.google.com/p/ocaml-extlib/
+.. _`Camomile`: http://camomile.sourceforge.net/
