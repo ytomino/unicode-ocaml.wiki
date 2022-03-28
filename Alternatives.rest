@@ -5,5 +5,10 @@
  Camomile is better and full-scale for handling unicode.
  However, it's too large for my purpose.
 
+The standard library module `Bytes`_ (since OCaml 4.14)
+ Currently, there are only functions for single Uchar.t.
+ It is necessary to write a loop and error handling, such as converting an entire string.
+
 .. _`ExtLib`: http://code.google.com/p/ocaml-extlib/
 .. _`Camomile`: http://camomile.sourceforge.net/
+.. _`Bytes`: https://github.com/ocaml/ocaml/blob/4.14/stdlib/bytes.mli#L520
